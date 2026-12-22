@@ -1,0 +1,9 @@
+{
+  "name": "mefzu",
+  "private": true,
+  "version": "1.0.0",
+  "description": "مِفزو — مساعد عربي بالصور والصوت من ديب سكاي",
+  "engines": {
+    "node": ">=18"
+  }
+}
